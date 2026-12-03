@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuminaLearn | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="LuminaLearn Home">
+        <span class="brand-icon" aria-hidden="true">LL</span>
+        <div class="brand-text">
+          <span class="brand-title">LuminaLearn</span>
+          <span class="brand-tagline">Open Academic Resource Hub</span>
+        </div>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle (No JavaScript Required) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#categories">Subject Categories</a></li>
+          <li><a href="#materials">Study Materials</a></li>
+          <li><a href="#multimedia">Multimedia Hub</a></li>
+          <li><a href="#academic-info">Academic Calendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO / INTRO BANNER ================= -->
+  <section id="top" class="hero-banner">
+    <div class="container hero-content">
+      <p class="hero-badge">Semester 1 • Student Portal</p>
+      <h1>Everything You Need to Master Your Coursework</h1>
+      <p class="hero-description">
+        Explore curated lecture notes, interactive lab manuals, recorded video tutorials, and exam preparation schedules designed for university students.
+      </p>
+      <div class="hero-actions">
+        <a href="#categories" class="btn btn-primary">Browse Subjects</a>
+        <a href="#materials" class="btn btn-secondary">Download Notes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN CONTENT + SIDEBAR LAYOUT ================= -->
+  <div class="container page-layout">
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+
+      <!-- Section 1: Subject Categories -->
+      <section id="categories" class="content-section" aria-labelledby="heading-categories">
+        <div class="section-header">
+          <h2 id="heading-categories">Core Subject Categories</h2>
+          <p>Structured learning pathways organized by academic discipline.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="resource-card">
+            <figure class="card-figure">
+              <svg viewBox="0 0 320 140" role="img" aria-label="Computer Science and Web Engineering illustration">
+                <rect width="320" height="140" fill="#1e3a8a"/>
+                <circle cx="265" cy="35" r="45" fill="#3b82f6" opacity="0.35"/>
+                <rect x="24" y="34" width="120" height="12" rx="6" fill="#93c5fd"/>
+                <rect x="24" y="56" width="175" height="10" rx="5" fill="#dbeafe" opacity="0.8"/>
+                <rect x="24" y="76" width="140" height="10" rx="5" fill="#dbeafe" opacity="0.6"/>
+                <text x="24" y="114" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold"><HTML / CSS / Algorithms></text>
+              </svg>
+              <figcaption>Module Track 01: Web Technologies & Software Foundations</figcaption>
+            </figure>
+            <div class="card-body">
+              <span class="tag tag-blue">Computer Science</span>
+              <h3>Web Engineering & Semantic Design</h3>
+              <p>Master responsive layouts, accessible document architecture, CSS Grid systems, and modern interface principles.</p>
+              <a href="#materials" class="card-link">Access 14 Resources →</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <figure class="card-figure">
+              <svg viewBox="0 0 320 140" role="img" aria-label="Applied Mathematics and Data Analysis illustration">
+                <rect width="320" height="140" fill="#0f766e"/>
+                <circle cx="270" cy="110" r="50" fill="#2dd4bf" opacity="0.3"/>
+                <polyline points="24,105 75,70 125,85 180,38 240,52" fill="none" stroke="#99f6e4" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="75" cy="70" r="5" fill="#ffffff"/>
+                <circle cx="125" cy="85" r="5" fill="#ffffff"/>
+                <circle cx="180" cy="38" r="5" fill="#ffffff"/>
+                <text x="24" y="30" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">f(x) = Σ Data & Calculus</text>
+              </svg>
+              <figcaption>Module Track 02: Quantitative Reasoning & Statistical Models</figcaption>
+            </figure>
+            <div class="card-body">
+              <span class="tag tag-teal">Mathematics</span>
+              <h3>Discrete Math & Applied Statistics</h3>
+              <p>Worked problem sets covering probability distributions, linear algebra matrices, and discrete logic proofs.</p>
+              <a href="#materials" class="card-link">Access 19 Resources →</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <figure class="card-figure">
+              <svg viewBox="0 0 320 140" role="img" aria-label="Academic Research and Technical Writing illustration">
+                <rect width="320" height="140" fill="#92400e"/>
+                <rect x="210" y="20" width="80" height="100" rx="8" fill="#f59e0b" opacity="0.3"/>
+                <rect x="24" y="36" width="150" height="12" rx="6" fill="#fde68a"/>
+                <rect x="24" y="60" width="165" height="10" rx="5" fill="#fef3c7" opacity="0.85"/>
+                <rect x="24" y="80" width="130" height="10" rx="5" fill="#fef3c7" opacity="0.65"/>
+                <text x="24" y="114" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">APA / IEEE Citation Standards</text>
+              </svg>
+              <figcaption>Module Track 03: Scholarly Communication & Literature Review</figcaption>
+            </figure>
+            <div class="card-body">
+              <span class="tag tag-amber">Research Skills</span>
+              <h3>Academic Writing & Citation Guides</h3>
+              <p>Templates for lab reports, peer-reviewed literature synthesis, and IEEE/APA bibliography formatting.</p>
+              <a href="#materials" class="card-link">Access 9 Resources →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Downloadable Study Materials -->
+      <section id="materials" class="content-section" aria-labelledby="heading-materials">
+        <div class="section-header">
+          <h2 id="heading-materials">Featured Study Materials</h2>
+          <p>Peer-reviewed handouts, quick-reference sheets, and workshop exercises.</p>
+        </div>
+
+        <div class="material-list">
+          <article class="material-item">
+            <div class="material-info">
+              <span class="material-type">PDF Guide • 2.4 MB</span>
+              <h3>Semantic HTML5 & Accessibility Quick-Reference Sheet</h3>
+              <p>Complete breakdown of document landmarks, ARIA roles, form labeling, and keyboard navigation best practices.</p>
+            </div>
+            <a href="#materials" class="btn btn-outline">Download PDF</a>
+          </article>
+
+          <article class="material-item">
+            <div class="material-info">
+              <span class="material-type">Workbook • 4.1 MB</span>
+              <h3>CSS Flexbox & Grid Layout Workshop Exercises</h3>
+              <p>Twelve hands-on responsive layout challenges with step-by-step visual solutions and breakpoint strategies.</p>
+            </div>
+            <a href="#materials" class="btn btn-outline">Download Pack</a>
+          </article>
+
+          <article class="material-item">
+            <div class="material-info">
+              <span class="material-type">Past Papers • 3.8 MB</span>
+              <h3>Midterm Exam Archive & Annotated Solutions (2023–2025)</h3>
+              <p>Official past examination papers accompanied by rubric breakdowns and common mistake analyses.</p>
+            </div>
+            <a href="#materials" class="btn btn-outline">View Archive</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Multimedia Learning Hub -->
+      <section id="multimedia" class="content-section" aria-labelledby="heading-multimedia">
+        <div class="section-header">
+          <h2 id="heading-multimedia">Multimedia Learning Hub</h2>
+          <p>Visual walkthroughs and audio revision podcasts for flexible studying.</p>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <figure class="media-figure">
+              <div class="video-placeholder" role="img" aria-label="Lecture video preview screen for Responsive CSS Architecture">
+                <div class="play-badge" aria-hidden="true">▶</div>
+                <span class="duration-badge">28:45</span>
+              </div>
+              <figcaption>
+                <strong>Lecture 04:</strong> Building Mobile-First Layouts with CSS Grid & Media Queries (Prof. A. Sharma)
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="media-card
